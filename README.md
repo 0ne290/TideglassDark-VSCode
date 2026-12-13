@@ -1,15 +1,49 @@
-# Tideglass Dark for VS Code
+<p align="center"><img src="icon.png" width="96" alt="Tideglass Dark logo"></p>
 
-A dark color theme inspired by [Tideglass Dark for JetBrains IDEs](https://github.com/0ne290/TideglassDark). It combines its blue-slate interface and warm literal colors with cool Go accents from the original local VS Code customization.
+<h1 align="center">Tideglass Dark</h1>
 
-## Install
+<p align="center"><strong>A dark theme for Visual Studio Code.</strong></p>
+<p align="center">Blue-slate surfaces, expressive cool syntax colors, and warm accents for data.</p>
 
-Download the VSIX from [GitHub Releases](https://github.com/0ne290/TideglassDark-VSCode/releases/latest) and install it using **Extensions: Install from VSIX...**, then select **Tideglass Dark** via **Preferences: Color Theme**. To build it yourself, run `vsce package` in this directory (requires Node.js and `@vscode/vsce`).
+Inspired by [Tideglass Dark for JetBrains IDEs](https://github.com/0ne290/TideglassDark), this theme brings its visual language to VS Code, with a few cool accents drawn from a customized Go setup.
 
-The theme uses both TextMate scopes and semantic tokens. Semantic highlighting depends on the language extension and its configuration; for Go, enable `gopls` semantic tokens if desired. VS Code and JetBrains use different token models, so the result is an adaptation rather than a pixel-identical port. Per-theme or global color overrides in VS Code settings may change the result.
+## Highlights
 
-The extension contains only a color theme: no runtime code, telemetry, network calls, fonts, or language extensions. Language coverage depends on the grammars and semantic providers installed in VS Code.
+- **A coordinated dark interface** for the editor, sidebar, tabs, panels, terminal, and common controls.
+- **Distinct syntax roles** for comments, keywords, types, functions, parameters, properties, strings, and numbers.
+- **Cold code, warm data:** blues, cyan, mint, and jade for executable code; restrained gold and amber for literals.
+- **TextMate and semantic highlighting**, for languages and extensions that provide the corresponding scopes or semantic tokens.
+- **No runtime code, telemetry, analytics, accounts, or network requests.**
 
-## License
+## Installation
 
-MIT; see [LICENSE](LICENSE). Based on the MIT-licensed Tideglass Dark theme by Tideglass contributors.
+Search for **Tideglass Dark** in the VS Code Extensions view, or download the VSIX from [GitHub Releases](https://github.com/0ne290/TideglassDark-VSCode/releases/latest) and run **Extensions: Install from VSIX...**. Then choose **Preferences: Color Theme → Tideglass Dark**.
+
+## Language support
+
+The theme uses general-purpose TextMate scopes and semantic token roles rather than depending on a particular programming language. Exact colors and distinctions depend on the language grammar, installed extensions, and the semantic token provider. For Go, `gopls` semantic tokens can provide additional distinctions:
+
+```json
+{
+  "editor.semanticHighlighting.enabled": true,
+  "gopls": { "semanticTokens": true }
+}
+```
+
+Existing global or per-theme color customizations may override the theme. VS Code and JetBrains use different token models, so this is an adaptation rather than a pixel-identical port.
+
+## Design philosophy
+
+Hue communicates the role of code. Cool colors keep executable code coherent, while warm colors distinguish data. Brackets, punctuation, and the surrounding interface remain visible without overwhelming the editor.
+
+## Support
+
+Tideglass Dark is free and open source. If you would like to support development, optional **USDT donations on the TRON (TRC20) network** are described on the [support page](https://0ne290.github.io/TideglassDark/support/). Donations do not unlock features.
+
+## Build from source
+
+Run `vsce package` in the repository root with Node.js and `@vscode/vsce` installed. Install the resulting VSIX using the command above.
+
+## Feedback and license
+
+Please report visual issues with the language, extension, token, and a screenshot on [GitHub Issues](https://github.com/0ne290/TideglassDark-VSCode/issues). Tideglass Dark is released under the [MIT License](LICENSE).
