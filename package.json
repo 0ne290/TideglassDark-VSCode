@@ -1,0 +1,31 @@
+{
+  "name": "tideglass-dark",
+  "displayName": "Tideglass Dark",
+  "description": "A cool, expressive dark theme inspired by Tideglass Dark for JetBrains IDEs.",
+  "version": "0.1.0",
+  "publisher": "tideglass",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/0ne290/TideglassDark-VSCode"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Tideglass Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/tideglass-dark-color-theme.json"
+      }
+    ]
+  },
+  "bugs": {
+    "url": "https://github.com/0ne290/TideglassDark-VSCode/issues"
+  },
+  "homepage": "https://github.com/0ne290/TideglassDark-VSCode#readme"
+}
